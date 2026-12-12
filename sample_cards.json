@@ -1,0 +1,86 @@
+[
+  {
+    "topic": "GDP",
+    "question": "GDP = C + I + G + ?",
+    "answer": "NX",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "GDP",
+    "question": "Real GDP adjusts nominal GDP for changes in what?",
+    "answer": "prices",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "GDP",
+    "question": "GDP deflator = nominal GDP / ? x 100",
+    "answer": "real GDP",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Labor",
+    "question": "What does MPL stand for?",
+    "answer": "marginal product of labor",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Labor",
+    "question": "If MPL rises, does labor demand shift left or right?",
+    "answer": "right",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Labor",
+    "question": "Unemployment rate = unemployed / ?",
+    "answer": "labor force",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Saving",
+    "question": "MPS = 1 - ?",
+    "answer": "MPC",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Saving",
+    "question": "National saving S = Y - C - ?",
+    "answer": "G",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Saving",
+    "question": "In a closed economy at equilibrium, national saving equals what?",
+    "answer": "investment",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Money",
+    "question": "Fisher equation: nominal interest rate is approximately real interest rate + ?",
+    "answer": "expected inflation",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Money",
+    "question": "Quantity equation: M x V = P x ?",
+    "answer": "Y",
+    "correct": 0,
+    "wrong": 0
+  },
+  {
+    "topic": "Money",
+    "question": "When the nominal interest rate rises, does money demand rise or fall?",
+    "answer": "fall",
+    "correct": 0,
+    "wrong": 0
+  }
+]
